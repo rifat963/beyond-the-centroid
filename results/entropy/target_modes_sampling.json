@@ -1,0 +1,8 @@
+{
+ "positions": 600,
+ "true_span_retokenizes": 1.0,
+ "samples_kept_mean": 63.995,
+ "seconds": 1698.8360188007355,
+ "reference": "Qwen/Qwen3.5-4B-Base",
+ "revision": "1001bb4d826a52d1f399e183466143f4da7b741b"
+}

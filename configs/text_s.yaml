@@ -1,0 +1,35 @@
+# Real text, model S, 0.4B tokens of FineWeb-Edu (data/prepare_fineweb_edu.py).
+# mu = 0.00003 by the mu rule (NOTES 2026-11-25); lam is set by scripts/lambda_sweep.py. Batch 16 x 2 fit at Gate 1 speed test.
+phase: text
+size: S
+arm: A1
+K: 8
+seed: 0
+data: bin
+data_dir: ~/btc-data/bin/fineweb-edu
+b: 0                   # not used for text
+k: 4
+graph_seed: 0
+graph_mode: regular
+target: span_only
+vocab_size: 50304
+block_size: 1024
+batch_size: 16
+grad_accum: 2
+n_pos: 64
+max_steps: 0
+max_tokens: 400000000
+lr: 0.0006
+warmup: 500
+weight_decay: 0.1
+grad_clip: 1.0
+lam: 0.1
+mu: 0.00003
+sigreg_on: trunk
+n_samples: 16
+val_batches: 20
+log_every: 50
+eval_every: 1000
+diag_every: 500
+ckpt_minutes: 30
+compile: true

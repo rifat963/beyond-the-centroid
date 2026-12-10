@@ -1,0 +1,36 @@
+# Gate 1: does every arm run on real text, with falling loss, no NaNs and VRAM within 16 GB?
+# Not a tuned or reported experiment. mu is far below the 0.02 placeholder because SIGReg's raw
+# value starts near 760; it is still NOT tuned.
+phase: gate1-tinystories
+size: S
+arm: A1
+K: 8
+seed: 0
+data: bin
+data_dir: ~/btc-data/bin/tinystories
+b: 0
+k: 4
+graph_seed: 0
+graph_mode: regular
+target: span_only
+vocab_size: 50304
+block_size: 512
+batch_size: 32
+grad_accum: 1
+n_pos: 64
+max_steps: 600
+max_tokens: 0
+lr: 0.0006
+warmup: 100
+weight_decay: 0.1
+grad_clip: 1.0
+lam: 0.1
+mu: 0.0005
+sigreg_on: trunk
+n_samples: 16
+val_batches: 20
+log_every: 50
+eval_every: 200
+diag_every: 200
+ckpt_minutes: 30
+compile: true

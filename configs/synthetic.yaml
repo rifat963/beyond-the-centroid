@@ -1,0 +1,39 @@
+# Synthetic graph walks, model S. Override with key=value, e.g. arm=A3 K=4 b=8 seed=1.
+# PLACEHOLDERS to be tuned or measured: lam (val-loss sweep), mu (tuned once on A1), max_steps,
+# lr, batch_size, n_pos. Write floats as 0.0003, not 3e-4 (yaml reads 3e-4 as text).
+phase: synth           # the run directory adds b and k automatically
+size: S
+arm: A1                # A0, A0s, A1, A2, A3, A4
+K: 8                   # A3 only
+seed: 0
+data: synthetic
+data_dir: ""           # not used for synthetic
+b: 1                   # branching factor 1, 2, 4, 8
+k: 1                   # span length: 1 main, 2 check
+graph_seed: 0          # one graph for all runs
+graph_mode: regular
+target: span_only      # span_only or in_context
+vocab_size: 512
+block_size: 128
+batch_size: 64
+grad_accum: 1
+n_pos: 32              # latent positions per sequence
+max_steps: 3000
+max_tokens: 0          # used only if max_steps is 0
+lr: 0.0003
+warmup: 200
+weight_decay: 0.1
+grad_clip: 1.0
+lam: 0.1
+mu: 0.02
+n_samples: 64
+val_batches: 20
+log_every: 50
+eval_every: 500
+diag_every: 500
+ckpt_minutes: 30
+compile: true
+head_hidden: null      # MLP width of A1-A3; null = d (the plan). H2b: 1024
+flow_ctx: 256          # A4 context width (plan 256; H2b 512)
+flow_hidden: 512       # A4 velocity width (plan 512; H2b 1024)
+euler_steps: 16        # A4 sampling steps at eval (plan 16; H2b 64)

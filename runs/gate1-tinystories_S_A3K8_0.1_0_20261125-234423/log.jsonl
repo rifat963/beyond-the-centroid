@@ -1,0 +1,1 @@
+{"event": "start", "step": 0, "total": 600, "device": "cuda", "torch": "2.15.0+cu132"}

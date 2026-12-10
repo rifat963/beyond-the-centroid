@@ -1,0 +1,10 @@
+{
+ "sentences": 3085,
+ "spearman": 0.5121592487136052,
+ "spearman_ci": [
+  0.4837302436143001,
+  0.539462939883914
+ ],
+ "model": "ibm-granite/granite-3.3-2b-base",
+ "revision": "c15dc681f4b2aeb4e576cdaae5434edfc17ed14d"
+}

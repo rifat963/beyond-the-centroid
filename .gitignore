@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# beyond-the-centroid: model checkpoints and large arrays are not part of the repository
+*.pt
+*.npz
+!paper/figures/data/*.npz

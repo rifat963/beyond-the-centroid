@@ -1,0 +1,10 @@
+{
+ "sentences": 3085,
+ "spearman": 0.5102381079071473,
+ "spearman_ci": [
+  0.4831000848985695,
+  0.5369187657182647
+ ],
+ "model": "Qwen/Qwen3.5-4B-Base",
+ "revision": "1001bb4d826a52d1f399e183466143f4da7b741b"
+}

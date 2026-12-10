@@ -1,0 +1,19 @@
+{
+ "val_ntp": 0.6983636081218719,
+ "hidden_rank": 138.31068420410156,
+ "val_perplexity": 2.0104601136170697,
+ "recovery_r0.125": 0.81640625,
+ "recovery_r0.25": 0.859375,
+ "recovery_r0.375": 0.869140625,
+ "recovery": 0.859375,
+ "recovery_ceiling": 1.0,
+ "centroid_distance": 1.4102299213409424,
+ "nearest_mode_distance": 4.8939900398254395,
+ "mode_spread": 5.313796043395996,
+ "radius": 2.656898021697998,
+ "energy_score": 3.131908893585205,
+ "target_scale": 1.001196026802063,
+ "target_rank": 49.51285934448242,
+ "n_modes": 2,
+ "peak_vram_gib": 1.6753630638122559
+}

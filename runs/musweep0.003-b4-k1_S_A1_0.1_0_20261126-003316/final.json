@@ -1,0 +1,16 @@
+{
+ "val_ntp": 1.39764044880867,
+ "hidden_rank": 155.13848876953125,
+ "val_perplexity": 4.045642794684418,
+ "recovery_r0.125": 0.0,
+ "recovery_r0.25": 0.0,
+ "recovery_r0.375": 0.0,
+ "recovery": 0.0,
+ "recovery_ceiling": 0.25,
+ "centroid_distance": 0.3147270679473877,
+ "energy_score": 6.765410423278809,
+ "target_scale": 1.0029857158660889,
+ "target_rank": 50.55868911743164,
+ "n_modes": 4,
+ "peak_vram_gib": 1.6491060256958008
+}

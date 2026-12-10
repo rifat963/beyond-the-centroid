@@ -1,0 +1,14 @@
+{
+ "positions_all": 475384,
+ "kept_by_both": 426363,
+ "span_entropy": {
+  "spearman": 0.9300541267887679,
+  "same_decile": 0.5081045963181609,
+  "within_one_decile": 0.8780053616284715
+ },
+ "next_token_entropy": {
+  "spearman": 0.9327507555794575,
+  "same_decile": 0.5429973989300197,
+  "within_one_decile": 0.8975778855107033
+ }
+}
